@@ -58,3 +58,7 @@ Pull Requests should
 ## There's something else I want to say
 
 Sure, just add an Issue. Or send an email.
+
+## Website
+
+See [the ribir website](https://richelbilderbeek.github.io/ribir/).

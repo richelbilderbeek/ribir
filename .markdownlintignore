@@ -1,0 +1,3 @@
+# Only the website (in the 'docs' folder) is checked
+site/**
+/README.md

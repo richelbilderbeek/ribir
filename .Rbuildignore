@@ -3,3 +3,13 @@
 ^\.Rproj\.user$
 ^\.travis\.yml$
 ^pics$
+^docs$
+^zensical\.toml$
+^site$
+^\.markdownlint\.jsonc$
+^\.markdownlintignore$
+^\.spellcheck\.yml$
+^\.wordlist\.txt$
+^wordlist\.dic$
+^\.github$
+^scripts$
