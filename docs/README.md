@@ -1,5 +1,6 @@
 # ribir
 
+![ribir logo](logo.svg){ align=right width="139" }
 This package tries to bring phylogenetics code closer to real English.
 
 For example:

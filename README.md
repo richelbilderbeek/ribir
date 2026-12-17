@@ -1,5 +1,4 @@
-# ribir
-
+# ribir <img src="man/figures/logo.svg" align="right" height="139" alt="ribir logo" />
 Branch|[![Travis CI logo](pics/TravisCI.png)](https://travis-ci.org)|[![AppVeyor logo](pics/AppVeyor.png)](https://www.appveyor.com)|[![Codecov logo](pics/Codecov.png)](https://www.codecov.io)
 ---|---|---|---
 master|[![Build Status](https://travis-ci.org/richelbilderbeek/ribir.svg?branch=master)](https://travis-ci.org/richelbilderbeek/ribir)|[![AppVeyor build status](https://ci.appveyor.com/api/projects/status/github/richelbilderbeek/ribir?branch=master&svg=true)](https://ci.appveyor.com/project/richelbilderbeek/ribir)|[![codecov.io](https://codecov.io/github/richelbilderbeek/ribir/coverage.svg?branch=master)](https://codecov.io/github/richelbilderbeek/ribir/branch/master)
