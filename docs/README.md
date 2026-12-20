@@ -59,5 +59,4 @@ Sure, just add an Issue. Or send an email.
 
 ## Links
 
-* [Source code](https://github.com/richelbilderbeek/ribir)
 * [Functions](functions.md)
