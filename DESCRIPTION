@@ -2,8 +2,7 @@ Package: ribir
 Version: 1.2
 Imports:
     ape,
-    beautier,
-    geiger
+    beautier
 Suggests:
     devtools,
     dplyr,
@@ -21,6 +20,7 @@ Suggests:
     testit,
     tidyr,
     TreeSim,
+    withr,
     WRS2
 Title: ribir, basic phylogenetics page
 Author: Richel J.C. Bilderbeek <richel@richelbilderbeek.nl>

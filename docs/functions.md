@@ -12,9 +12,8 @@ Function | Description
 `check_phylogeny` | Checks if the input is a phylogeny
 `fasta_to_phylo` | Create a random phylogeny, with the same taxa names as the FASTA file and the desired crown age
 `fastas_to_phylos` | Create one or more random phylogenies.
-`is_on_appveyor` | Determines if the environment is AppVeyor
-`is_on_ci` | Determines if the environment is Travis CI
-`is_on_travis` | Determines if the environment is Travis CI
+`is_on_ci` | Determines if the environment is a continuous integration service
+`is_on_github_actions` | Determines if the environment is GitHub Actions
 `is_pbd_sim_output` | Does not use pbd_sim()$stree, but generates these like PBD does
 `is_phylogeny` | Checks if the input is a phylogeny
 `is_whole_number` | Checks if x is a single, whole-number variable

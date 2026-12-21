@@ -30,5 +30,7 @@ fasta_to_phylo <- function(fasta_filename, crown_age) {
   # Create a random tree ...
   phylo <- ape::rcoal(n = length(taxa_names), tip.label = taxa_names)
   # ... with the correct crown age
-  geiger::rescale(phylo, "depth", crown_age)
+  phylo$edge.length <- phylo$edge.length * crown_age /
+    max(ape::node.depth.edgelength(phylo))
+  phylo
 }
