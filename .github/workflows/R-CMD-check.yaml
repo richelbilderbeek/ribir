@@ -28,7 +28,7 @@ jobs:
       - name: Install dependencies
         run: |
           install.packages(c("remotes", "rcmdcheck", "covr", "lintr"))
-          remotes::install_github("rsetienne/PBD/PBD")
+          remotes::install_github("rsetienne/PBD")
           remotes::install_deps(dependencies = TRUE)
         shell: Rscript {0}
 
